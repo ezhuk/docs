@@ -12,7 +12,7 @@ Make sure you have `Node.js` installed on your machine, then run the following c
 npm install -g mint
 ```
 
-To preview the documentation locally, run the develoment server as follows:
+To preview the documentation locally, run the development server as follows:
 
 
 ```bash
