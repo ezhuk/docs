@@ -7,6 +7,15 @@ repos:
       - id: end-of-file-fixer
       - id: trailing-whitespace
         args: [--markdown-linebreak-ext=md, --markdown-linebreak-ext=mdx]
+  - repo: https://github.com/python-jsonschema/check-jsonschema
+    rev: d1da4c0f8c655437c971dd11256394e34b4dbedd  # frozen: 0.40.0
+    hooks:
+      - id: check-dependabot
+  - repo: https://github.com/vale-cli/vale
+    rev: 74aa23a8b7d131b08b423685fe4100127b5c6c6d  # frozen: v3.29.0
+    hooks:
+      - id: vale
+        files: \.(md|mdx)$
   - repo: https://github.com/rhysd/actionlint
     rev: 914e7df21a07ef503a81201c76d2b11c789d3fca  # frozen: v1.7.12
     hooks:
