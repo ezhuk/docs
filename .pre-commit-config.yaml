@@ -12,7 +12,7 @@ repos:
     hooks:
       - id: check-dependabot
   - repo: https://github.com/vale-cli/vale
-    rev: 74aa23a8b7d131b08b423685fe4100127b5c6c6d  # frozen: v3.29.0
+    rev: 8839e68b2783265791c9387c7e9953eb9226ae98  # frozen: v3.33.1
     hooks:
       - id: vale
         files: \.(md|mdx)$
